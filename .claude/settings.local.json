@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git ls-remote *)",
+      "PowerShell($cs = Get-CimInstance Win32_ComputerSystem; \"TotalRAM_GB: {0:N1}\" -f \\($cs.TotalPhysicalMemory/1GB\\); $cpu = Get-CimInstance Win32_Processor; \"Cores: $\\($cpu.NumberOfCores\\)  Logical: $\\($cpu.NumberOfLogicalProcessors\\)\")",
+      "Bash(./gradlew applyPatches --no-daemon)",
+      "Bash(cd /c/Users/Matt_/Desktop/ShinobiReborn/ShinobiAbilities/src/main/java/com/reborn/shinobiabilities/mobility && wc -l *.java | sort -n)",
+      "Bash(git config *)"
+    ]
+  }
+}
